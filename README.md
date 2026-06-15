@@ -194,3 +194,5 @@ pip install torch numpy pandas scikit-learn matplotlib seaborn
 ## Technologies
 
 `Python` · `PyTorch` · `scikit-learn` · `NumPy` · `pandas` · `Matplotlib` · `Seaborn`
+
+
